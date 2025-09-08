@@ -1,5 +1,51 @@
 /* Your CSS here. */
-.test {
-    color: red;
+
+html, body {
+    height: 100%;
+    margin: 0;
+    background: white;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    padding: 10px;
+}
+
+.inner-background #email {
+    font-style: italic;
     font-weight: bold;
+    color: white;
+    font-size: 12px;
+}
+
+.inner-background #github {
+  font-weight: bold; 
+  color: purple;
+}
+
+.inner-background #about {
+    text-align: center;
+}
+
+.inner-background {
+    background: gray;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    flex-direction: column;
+    height: 90%;
+
+    color: white;
+    
+    
+}
+
+.outer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100%;
 }
